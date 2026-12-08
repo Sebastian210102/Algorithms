@@ -353,4 +353,48 @@ When we call a function into another function the main function starts, and call
 
 The advantage of staks is you can save the information of all the "oppend" but the cost: save all the info is take up a lot of memory.
 
-page 75
+# Chapter 4 
+
+## Divide and conquer 
+
+D&C can take some time to grasp. We can suppose you are a farmer with a plot of land. 
+
+You want to divide this farm evenly into square plots. We want the plots to be as big as possible. 
+
+
+How do you figure out the largest square size you can use. We can use trhe D&C strategy. There are two steps to solving a problem using D&C 
+
+1. Figure out the base case. This should be the simplest possible case.
+2. Divide or decrease your problem until it becomes te bae cae. 
+
+
+So, What is the largest squares size we can use?
+
+Fisrt, figure out the base case. The easist case would be if pone side was multiple of the other size. If oour farm is 50x25 
+
+25x25
+
+## Quicksort
+
+This is a sorting algothm. Its faster than selection sorted and is frequently used in real life. 
+Let's use a quicksort an array
+
+We can start that some arrays dont need to be sorted, beacouse are empty or has only one elemen. 
+For this scenarios we can return the same array there is not nothing to sort.
+
+This is how quicksirt works. First, pick an element from the array. This elemente is called the pivot. 
+Now find the elements smaller than the pivot and the elements larger than the pivot. And  we add this elements into in another empty array
+
+* This is called partitioning. 
+* We have sub-array of all the numbers less than pivot
+* The pivot
+* A sub array of all the numbers greather than pivot
+
+These two sub_arrays aren't sorted only are partiotaned. But if they were sorted, then sorting the whole array would 
+be pretty easy. 
+
+If the subarrays are sorted, then we need only to combine  the whole thing as **left array + pivot + right array**
+
+How we can sorted the arrays?
+The quicksort base case already kwons how sorte empty arrays
+
